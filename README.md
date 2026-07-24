@@ -2,7 +2,7 @@ NOTE: CLI-SGA-2 Folder renamed -> CLI-Graded-Assignment-2
 
 # Assignment
 
-Staff Graded Assignment 2 (SGA 2)
+Command Line Interfaces and Scripting Staff Graded Assignment 2
 
 # Repository Structure
 
