@@ -1,0 +1,4 @@
+ERROR: Failed to mount /dev/sdb1
+ERROR: Authentication token expired
+ERROR: disk write failed
+ERROR: connection timeout

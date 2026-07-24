@@ -1,0 +1,10 @@
+INFO: System boot completed
+INFO: Network interface up
+ERROR: Failed to mount /dev/sdb1
+INFO: Cache cleared
+ERROR: Authentication token expired
+INFO: Backup job started
+INFO: service started
+ERROR: disk write failed
+INFO: retrying connection
+ERROR: connection timeout
