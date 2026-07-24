@@ -2,7 +2,7 @@ NOTE: CLI-SGA-2 Folder renamed -> CLI-Graded-Assignment-2
 
 # Assignment
 
-Subjective Graded Assignment (SGA 2)
+Staff Graded Assignment 2 (SGA 2)
 
 # Repository Structure
 
