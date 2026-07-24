@@ -1,6 +1,0 @@
-Duplicate found: ./submissions/student5.txt (matches ./submissions/student1.txt)
-Submission Processing Report
------------------------------
-Total files processed: 5
-Duplicate files found: 1
-Unique files backed up: 4

@@ -1,8 +1,0 @@
-3 employee records written
-Record 2 updated
-
-Employee Records
-------------------------
-ID: 101	Name: Alia	Salary: 45000.00
-ID: 102	Name: Karan	Salary: 60000.00
-ID: 103	Name: Rishi	Salary: 48000.00

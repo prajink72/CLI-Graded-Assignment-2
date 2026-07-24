@@ -1,3 +1,0 @@
-Parent monitoring child PID = 68027
-Child unresponsive after 5 sec, sending SIGKILL
-Child terminated and reaped
